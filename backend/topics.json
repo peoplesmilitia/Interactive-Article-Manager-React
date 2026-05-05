@@ -1,0 +1,66 @@
+{
+  "topics": [
+    {
+      "id": "topic-1",
+      "title": "Topic 1",
+      "description": "Articles about Topic 1.",
+      "articles": [
+        {
+          "id": "article-uuid1",
+          "source": {
+            "id": "source-id1",
+            "name": "Source Name 1"
+          },
+          "author": "Article Author 1",
+          "title": "Article Title 1",
+          "description": "Article description 1.",
+          "url": "article-url-1",
+          "urlToImage": "article-image-url-1",
+          "publishedAt": "2025-11-01T02:00:57Z",
+          "content": "Article 1 shortened content … [+xxxx chars]"
+        },
+        {
+          "id": "article-uuid2",
+          "source": {
+            "id": "source-id1",
+            "name": "Source Name 2"
+          },
+          "author": "Article Author 2",
+          "title": "Article Title 2",
+          "description": "Article description 2.",
+          "url": "article-url-2",
+          "urlToImage": "article-image-url-2",
+          "publishedAt": "2025-11-01T02:00:57Z",
+          "content": "Article 2 shortened content … [+xxxx chars]"
+        }
+      ]
+    },
+    {
+      "id": "topic-2",
+      "title": "Topic 2",
+      "description": "Articles about Topic 2.",
+      "articles": [
+        {
+          "id": "article-uuid3",
+          "source": {
+            "id": "source-id1",
+            "name": "Source Name 1"
+          },
+          "author": "Article Author 3",
+          "title": "Article Title 3",
+          "description": "Article description 3.",
+          "url": "article-url-3",
+          "urlToImage": "article-image-url-3",
+          "publishedAt": "2025-11-01T02:00:57Z",
+          "content": "Article 3 shortened content … [+xxxx chars]"
+        }
+      ]
+    },
+    {
+      "id": "topic-3",
+      "title": "Topic 3",
+      "description": "A topic with no articles.",
+      "articles": []
+    }
+  ]
+}
