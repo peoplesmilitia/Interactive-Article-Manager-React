@@ -1,5 +1,0 @@
-# Deployment Strategy
-
-## Frontend
-
-## Backend
